@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "599885849179",
+    "project_id": "aboelfotouh-7bdd9",
+    "storage_bucket": "aboelfotouh-7bdd9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:599885849179:android:bb7e6509c382183a4ad57e",
+        "android_client_info": {
+          "package_name": "com.example.abo_fotouh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsrnTjLdE7rhq4SkvsUoTbo72Gu2ao_d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
